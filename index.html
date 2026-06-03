@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>智能文本统计器</title>
+  <!-- 1. 引入外部 CSS 样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+  <h1> 智能文本统计器</h1>
+  <div class="input-block">
+    <label for="editor">可编辑文本区:</label>
+    <textarea id="editor" rows="8" placeholder="请在此输入内容,系统将实时统
+计..."></textarea>
+  </div>
+  <div class="stats-group">
+    <div class="stat-item">
+      <label for="wordCount">单词数量:</label>
+      <input type="text" id="wordCount" value="0" readonly>
+    </div>
+    <div class="stat-item">
+      <label for="numberCount">数字数量:</label>
+      <input type="text" id="numberCount" value="0" readonly>
+    </div>
+  </div>
+</div>
+<!-- 2. 引入外部 JavaScript 业务逻辑 -->
+<script src="js/app.js"></script>
+</body>
+</html>
